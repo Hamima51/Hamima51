@@ -1,6 +1,6 @@
 ## Hi there 👋
 My name is Hamima akter Lia
-
+I am a student of Lab University of Applied Sciences
 <!--
 **Hamima51/Hamima51** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
